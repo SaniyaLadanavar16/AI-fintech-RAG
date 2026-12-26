@@ -1,0 +1,157 @@
+date,description,category,type,amount
+2024-01-03,Enterprise SaaS Subscriptions - Q1 Cohort,SaaS Revenue,revenue,95000
+2024-01-03,SMB SaaS Subscriptions - January,SaaS Revenue,revenue,42000
+2024-01-08,Engineering Salaries - January,Engineering & R&D,expense,68000
+2024-01-08,AWS & Cloud Infrastructure,Cloud Infrastructure,expense,18500
+2024-01-10,Sales Team Salaries - January,Sales & Marketing,expense,32000
+2024-01-12,Professional Services - Acme Corp Implementation,Professional Services,revenue,28000
+2024-01-15,Office & General Admin,General & Administrative,expense,8500
+2024-01-15,Customer Success Team,Customer Success,expense,22000
+2024-01-18,Google Ads Campaign - January,Sales & Marketing,expense,9500
+2024-01-20,Support Contract Renewals - January,Support Contracts,revenue,15000
+2024-01-25,Software & SaaS Licenses,General & Administrative,expense,4200
+2024-01-28,Travel & Entertainment,General & Administrative,expense,2800
+2024-02-01,Enterprise SaaS Subscriptions - Q1 Cohort,SaaS Revenue,revenue,97500
+2024-02-01,SMB SaaS Subscriptions - February,SaaS Revenue,revenue,44500
+2024-02-06,Engineering Salaries - February,Engineering & R&D,expense,68000
+2024-02-06,AWS & Cloud Infrastructure,Cloud Infrastructure,expense,19200
+2024-02-08,Sales Team Salaries - February,Sales & Marketing,expense,32000
+2024-02-14,Professional Services - Globex Corp Onboarding,Professional Services,revenue,32000
+2024-02-15,Office & General Admin,General & Administrative,expense,8200
+2024-02-15,Customer Success Team,Customer Success,expense,22000
+2024-02-20,Google Ads Campaign - February,Sales & Marketing,expense,10500
+2024-02-20,Support Contract Renewals - February,Support Contracts,revenue,17500
+2024-02-26,Software & SaaS Licenses,General & Administrative,expense,4200
+2024-02-27,Contractor Payments - Frontend Development,Engineering & R&D,expense,8500
+2024-03-01,Enterprise SaaS Subscriptions - Q1 Cohort,SaaS Revenue,revenue,101000
+2024-03-01,SMB SaaS Subscriptions - March,SaaS Revenue,revenue,46000
+2024-03-07,Engineering Salaries - March,Engineering & R&D,expense,68000
+2024-03-07,AWS & Cloud Infrastructure,Cloud Infrastructure,expense,20100
+2024-03-10,Sales Team Salaries - March,Sales & Marketing,expense,33500
+2024-03-15,Professional Services - Initech Corp,Professional Services,revenue,25000
+2024-03-15,Office & General Admin,General & Administrative,expense,8800
+2024-03-15,Customer Success Team,Customer Success,expense,23000
+2024-03-18,Google Ads Campaign - March,Sales & Marketing,expense,11200
+2024-03-20,Support Contract Renewals - Q1 Batch,Support Contracts,revenue,21000
+2024-03-25,Software & SaaS Licenses,General & Administrative,expense,4500
+2024-03-28,Travel & Entertainment,General & Administrative,expense,4200
+2024-03-29,Legal & Compliance Fees,General & Administrative,expense,6500
+2024-04-01,Enterprise SaaS Subscriptions - Q2 Expansion,SaaS Revenue,revenue,108000
+2024-04-01,SMB SaaS Subscriptions - April,SaaS Revenue,revenue,49000
+2024-04-05,Engineering Salaries - April,Engineering & R&D,expense,70000
+2024-04-05,AWS & Cloud Infrastructure,Cloud Infrastructure,expense,21500
+2024-04-08,Sales Team Salaries - April,Sales & Marketing,expense,34000
+2024-04-12,Professional Services - Umbrella Ltd,Professional Services,revenue,38000
+2024-04-15,Office & General Admin,General & Administrative,expense,8500
+2024-04-15,Customer Success Team,Customer Success,expense,24000
+2024-04-18,Google Ads Campaign - April,Sales & Marketing,expense,12500
+2024-04-22,LinkedIn Sponsored Content,Sales & Marketing,expense,5500
+2024-04-25,Support Contract Renewals - April,Support Contracts,revenue,22000
+2024-04-26,Software & SaaS Licenses,General & Administrative,expense,4500
+2024-04-30,Contractor Payments - Data Engineering,Engineering & R&D,expense,12000
+2024-05-01,Enterprise SaaS Subscriptions - Q2 Expansion,SaaS Revenue,revenue,115000
+2024-05-01,SMB SaaS Subscriptions - May,SaaS Revenue,revenue,52000
+2024-05-07,Engineering Salaries - May,Engineering & R&D,expense,70000
+2024-05-07,AWS & Cloud Infrastructure,Cloud Infrastructure,expense,23000
+2024-05-09,Sales Team Salaries - May,Sales & Marketing,expense,35000
+2024-05-15,Professional Services - Massive Dynamics,Professional Services,revenue,42000
+2024-05-15,Office & General Admin,General & Administrative,expense,9000
+2024-05-15,Customer Success Team,Customer Success,expense,25500
+2024-05-17,Google Ads Campaign - May,Sales & Marketing,expense,14000
+2024-05-20,Trade Show Participation - TechSummit,Sales & Marketing,expense,18000
+2024-05-22,Support Contract Renewals - May,Support Contracts,revenue,24000
+2024-05-28,Software & SaaS Licenses,General & Administrative,expense,4800
+2024-05-30,Travel & Entertainment,General & Administrative,expense,5500
+2024-06-01,Enterprise SaaS Subscriptions - Q2 Expansion,SaaS Revenue,revenue,122000
+2024-06-01,SMB SaaS Subscriptions - June,SaaS Revenue,revenue,56000
+2024-06-05,Engineering Salaries - June,Engineering & R&D,expense,72000
+2024-06-05,AWS & Cloud Infrastructure,Cloud Infrastructure,expense,24500
+2024-06-07,Sales Team Salaries - June,Sales & Marketing,expense,35000
+2024-06-14,Professional Services - Cyberdyne Systems,Professional Services,revenue,48000
+2024-06-15,Office & General Admin,General & Administrative,expense,9200
+2024-06-15,Customer Success Team,Customer Success,expense,26000
+2024-06-19,Google Ads Campaign - June,Sales & Marketing,expense,15000
+2024-06-25,Support Contract Renewals - Q2 Batch,Support Contracts,revenue,27000
+2024-06-27,Software & SaaS Licenses,General & Administrative,expense,5200
+2024-06-28,Legal & Compliance Fees - GDPR Audit,General & Administrative,expense,9500
+2024-07-01,Enterprise SaaS Subscriptions - Q3 Cohort,SaaS Revenue,revenue,128000
+2024-07-01,SMB SaaS Subscriptions - July,SaaS Revenue,revenue,59000
+2024-07-05,Engineering Salaries - July,Engineering & R&D,expense,72000
+2024-07-05,AWS & Cloud Infrastructure - Scaled Infra,Cloud Infrastructure,expense,28000
+2024-07-08,Sales Team Salaries - July,Sales & Marketing,expense,37000
+2024-07-10,New Sales Hire Onboarding x3,Sales & Marketing,expense,22000
+2024-07-12,Professional Services - Pied Piper Inc,Professional Services,revenue,45000
+2024-07-14,Brand Campaign Production - Q3 Push,Sales & Marketing,expense,35000
+2024-07-15,Office & General Admin,General & Administrative,expense,9500
+2024-07-15,Customer Success Team,Customer Success,expense,28000
+2024-07-16,LinkedIn + Google Ads - Aggressive Q3 Push,Sales & Marketing,expense,38000
+2024-07-20,Trade Show Sponsorship - Enterprise Connect,Sales & Marketing,expense,25000
+2024-07-22,Support Contract Renewals - July,Support Contracts,revenue,29000
+2024-07-24,Software & SaaS Licenses,General & Administrative,expense,5200
+2024-07-26,Contractor Payments - Mobile App Dev,Engineering & R&D,expense,18000
+2024-07-30,Travel & Entertainment - Sales Conference,General & Administrative,expense,8500
+2024-08-01,Enterprise SaaS Subscriptions - Q3 Cohort,SaaS Revenue,revenue,134000
+2024-08-01,SMB SaaS Subscriptions - August,SaaS Revenue,revenue,61000
+2024-08-06,Engineering Salaries - August,Engineering & R&D,expense,74000
+2024-08-06,AWS & Cloud Infrastructure,Cloud Infrastructure,expense,27500
+2024-08-08,Sales Team Salaries - August,Sales & Marketing,expense,40000
+2024-08-15,Professional Services - Hooli Corp,Professional Services,revenue,52000
+2024-08-15,Office & General Admin,General & Administrative,expense,9500
+2024-08-15,Customer Success Team,Customer Success,expense,28500
+2024-08-19,Google Ads Campaign - August,Sales & Marketing,expense,18000
+2024-08-22,Support Contract Renewals - August,Support Contracts,revenue,31000
+2024-08-26,Software & SaaS Licenses,General & Administrative,expense,5200
+2024-08-29,Travel & Entertainment,General & Administrative,expense,4800
+2024-09-01,Enterprise SaaS Subscriptions - Q3 Cohort,SaaS Revenue,revenue,131000
+2024-09-01,SMB SaaS Subscriptions - September,SaaS Revenue,revenue,57000
+2024-09-05,Engineering Salaries - September,Engineering & R&D,expense,74000
+2024-09-05,AWS & Cloud Infrastructure,Cloud Infrastructure,expense,26800
+2024-09-08,Sales Team Salaries - September,Sales & Marketing,expense,40000
+2024-09-10,Customer Refunds - SMB Churned Accounts,SaaS Revenue,expense,18500
+2024-09-14,Professional Services - Initech Corp Phase 2,Professional Services,revenue,38000
+2024-09-15,Office & General Admin,General & Administrative,expense,9200
+2024-09-15,Customer Success Team,Customer Success,expense,29000
+2024-09-19,Google Ads Campaign - September,Sales & Marketing,expense,16500
+2024-09-24,Support Contract Renewals - Q3 Batch,Support Contracts,revenue,28000
+2024-09-26,Software & SaaS Licenses,General & Administrative,expense,5500
+2024-09-30,Legal & Compliance Fees,General & Administrative,expense,7200
+2024-10-01,Enterprise SaaS Subscriptions - Q4 Growth,SaaS Revenue,revenue,140000
+2024-10-01,SMB SaaS Subscriptions - October,SaaS Revenue,revenue,63000
+2024-10-04,Engineering Salaries - October,Engineering & R&D,expense,76000
+2024-10-04,AWS & Cloud Infrastructure,Cloud Infrastructure,expense,28500
+2024-10-07,Sales Team Salaries - October,Sales & Marketing,expense,41000
+2024-10-15,Professional Services - Soylent Corp,Professional Services,revenue,55000
+2024-10-15,Office & General Admin,General & Administrative,expense,9800
+2024-10-15,Customer Success Team,Customer Success,expense,30000
+2024-10-18,Google Ads Campaign - October,Sales & Marketing,expense,17500
+2024-10-22,Support Contract Renewals - October,Support Contracts,revenue,32000
+2024-10-24,New Product Feature Launch - PR Costs,Sales & Marketing,expense,8500
+2024-10-28,Software & SaaS Licenses,General & Administrative,expense,5500
+2024-10-30,Contractor Payments - ML Engineering,Engineering & R&D,expense,15000
+2024-11-01,Enterprise SaaS Subscriptions - Q4 Growth,SaaS Revenue,revenue,149000
+2024-11-01,SMB SaaS Subscriptions - November,SaaS Revenue,revenue,67000
+2024-11-05,Engineering Salaries - November,Engineering & R&D,expense,76000
+2024-11-05,AWS & Cloud Infrastructure,Cloud Infrastructure,expense,30000
+2024-11-07,Sales Team Salaries - November,Sales & Marketing,expense,42000
+2024-11-14,Professional Services - Umbrella Ltd Phase 2,Professional Services,revenue,60000
+2024-11-15,Office & General Admin,General & Administrative,expense,9800
+2024-11-15,Customer Success Team,Customer Success,expense,31000
+2024-11-19,Google Ads Campaign - November,Sales & Marketing,expense,18500
+2024-11-20,Black Friday Campaign Push,Sales & Marketing,expense,12000
+2024-11-25,Support Contract Renewals - Q4 Batch,Support Contracts,revenue,35000
+2024-11-27,Software & SaaS Licenses,General & Administrative,expense,5800
+2024-11-29,Travel & Entertainment - Sales Kickoff,General & Administrative,expense,7200
+2024-12-01,Enterprise SaaS Subscriptions - Q4 Growth,SaaS Revenue,revenue,161000
+2024-12-01,SMB SaaS Subscriptions - December,SaaS Revenue,revenue,72000
+2024-12-03,Year-End Enterprise Deals - New Logos x4,SaaS Revenue,revenue,45000
+2024-12-05,Engineering Salaries - December,Engineering & R&D,expense,78000
+2024-12-05,AWS & Cloud Infrastructure,Cloud Infrastructure,expense,31500
+2024-12-07,Sales Team Salaries - December,Sales & Marketing,expense,44000
+2024-12-10,Professional Services - Massive Dynamics Phase 2,Professional Services,revenue,65000
+2024-12-15,Office & General Admin,General & Administrative,expense,10500
+2024-12-15,Customer Success Team,Customer Success,expense,33000
+2024-12-18,Google Ads Campaign - December,Sales & Marketing,expense,16000
+2024-12-20,Support Contract Renewals - Year-End,Support Contracts,revenue,40000
+2024-12-23,Software & SaaS Licenses - Annual Renewals,General & Administrative,expense,12000
+2024-12-27,Year-End Bonuses - Engineering & CS,Engineering & R&D,expense,22000
+2024-12-30,Legal & Compliance Fees - Annual,General & Administrative,expense,9500

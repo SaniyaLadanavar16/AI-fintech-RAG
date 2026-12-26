@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import chromadb; print\\(chromadb.__version__\\)\")",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.12/bin/pip3 install:*)"
+    ]
+  }
+}

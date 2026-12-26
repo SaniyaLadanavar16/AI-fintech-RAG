@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.chromadb/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+settings.local.json
+venv/
+.venv/
